@@ -1,0 +1,22 @@
+name: Release
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Package SlashFocus + MV3 extension zip
+        run: zip -r slashfocus-bundle.zip slashfocus_core.py slashfocus_guard.py dashboard.html config.example.json requirements.txt LICENSE extensions/ hooks/
+      - name: Attach bundle to GitHub Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: slashfocus-bundle.zip
