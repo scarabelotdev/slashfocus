@@ -1,0 +1,23 @@
+{
+  "manifest_version": 3,
+  "name": "SlashFocus Shield (No-Shorts + Focus Sync)",
+  "version": "2.0.0",
+  "description": "Blocks YouTube Shorts 24/7 and syncs distracting domains in real time with SlashFocus Focus Blocks and Sleep Lock.",
+  "permissions": ["storage", "alarms"],
+  "host_permissions": ["http://127.0.0.1:7742/*"],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://*.youtube.com/*"],
+      "css": ["no_shorts.css"],
+      "run_at": "document_start"
+    },
+    {
+      "matches": ["http://*/*", "https://*/*"],
+      "js": ["content.js"],
+      "run_at": "document_start"
+    }
+  ]
+}

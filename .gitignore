@@ -1,0 +1,22 @@
+# Personal state, local config & runtime artifacts (NEVER commit personal logs/journals)
+config.json
+slashfocus_state.json
+foco_state.json
+state.json
+tasks.json
+slashfocus_guard.log
+slashfocus_guard.pid
+*.log
+*.pid
+*.tmp
+
+# Python bytecode & virtualenvs
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+
+# OS clutter
+.DS_Store
+Thumbs.db

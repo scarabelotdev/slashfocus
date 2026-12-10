@@ -1,0 +1,11 @@
+/* Hide YouTube Shorts shelves, sidebar buttons, and Shorts cards (normal long-form videos remain untouched) */
+ytd-reel-shelf-renderer,
+ytd-rich-shelf-renderer[is-shorts],
+ytd-shorts,
+ytd-mini-guide-entry-renderer[aria-label="Shorts"],
+ytd-guide-entry-renderer a[title="Shorts"],
+a[href^="/shorts/"],
+ytm-reel-shelf-renderer,
+grid-shelf-view-model:has(a[href^="/shorts/"]) {
+  display: none !important;
+}

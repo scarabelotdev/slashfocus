@@ -1,0 +1,3 @@
+# SlashFocus runs on Python 3.10+ standard library (zero required runtime dependencies!).
+# Pillow is only optional if you delete foco_tray.ico and want auto-generated tray icons:
+# pillow>=10.0.0

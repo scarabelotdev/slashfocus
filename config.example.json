@@ -1,0 +1,159 @@
+{
+  "user_name": "",
+  "host": "127.0.0.1",
+  "port": 7742,
+  "contract_days": 14,
+  "sleep_window": {
+    "start": "22:30",
+    "end": "05:30"
+  },
+  "anti_impulse_seconds": 15,
+  "proofs": {
+    "body": {
+      "label": "Body — Movement & Calisthenics",
+      "placeholder": "What physical movement did you actually do today?",
+      "chips": [
+        ["15 push-ups", "15 slow push-ups + shoulder stretch"],
+        ["Squats + plank", "20 squats + 40s plank"],
+        ["Walk outside", "20-minute outdoor walk + water"]
+      ],
+      "low_energy_chips": [
+        ["Min: 5 push-ups", "5 slow push-ups + stretch (low battery)"],
+        ["Min: 10m walk", "10-minute walk outside + water"]
+      ]
+    },
+    "space": {
+      "label": "Space — Clear Desk or Room",
+      "placeholder": "Which physical zone did you reset?",
+      "chips": [
+        ["Clean desk (15m)", "Desk 100% cleared, mugs and trash removed (15m)"],
+        ["Room reset", "Floor clear, bed made, laundry put away"]
+      ],
+      "low_energy_chips": [
+        ["Min: 5m desk", "5 minutes clearing mugs, wrappers, and desk clutter"],
+        ["Min: bed + trash", "Straightened bed and took the trash bag out"]
+      ]
+    },
+    "craft": {
+      "label": "Craft — 1 Focused 50-Min Work Block",
+      "placeholder": "What concrete deliverable did you ship?",
+      "chips": [
+        ["50m Deep Work", "50-minute uninterrupted coding or writing block"],
+        ["Ship Commit / PR", "Shipped a concrete feature commit with tests"],
+        ["Client / Income", "Completed paid deliverable or sent proposal"]
+      ],
+      "low_energy_chips": [
+        ["Min: 25m focus", "1 focused 25-minute block with zero distractions"],
+        ["1 scoped step", "Finished 1 small scoped task or code review"]
+      ]
+    }
+  },
+  "blocked_processes": [
+    "steam.exe",
+    "example-game.exe"
+  ],
+  "blocked_domains": [
+    {
+      "pattern": "youtube.com/shorts",
+      "mode": "ALWAYS",
+      "label": "YouTube Shorts (24/7)"
+    },
+    {
+      "pattern": "youtube.com",
+      "mode": "POMO_SLEEP",
+      "label": "YouTube (Focus + Sleep)"
+    },
+    {
+      "pattern": "instagram.com",
+      "mode": "POMO_SLEEP",
+      "label": "Instagram (Focus + Sleep)"
+    },
+    {
+      "pattern": "reddit.com",
+      "mode": "POMO_SLEEP",
+      "label": "Reddit (Focus + Sleep)"
+    }
+  ],
+  "reset_audio_path": "",
+  "room_reset_zones": [
+    {
+      "id": "dz_prep",
+      "tag": "0 · Ignition (30s)",
+      "title": "Pre-Ignition — Grab Your Kit",
+      "steps": [
+        {"id": "s_pr_1", "text": "Start ambient rain, fireplace, or your favorite playlist", "done": false},
+        {"id": "s_pr_2", "text": "Open 1 large trash bag right next to the door", "done": false},
+        {"id": "s_pr_3", "text": "Place broom, microfiber cloth, and gentle cleaner within reach", "done": false},
+        {"id": "s_pr_4", "text": "Fill a bottle of water and set it on a safe corner", "done": false}
+      ]
+    },
+    {
+      "id": "dz_desk",
+      "tag": "1 · Cockpit",
+      "title": "Desk & Workstation Surface",
+      "steps": [
+        {"id": "s_dk_1", "text": "Remove all mugs, dishes, and wrappers from the desk", "done": false},
+        {"id": "s_dk_2", "text": "Sort loose papers into the DOCUMENTS box or trash", "done": false},
+        {"id": "s_dk_3", "text": "Wipe down desk surface, keyboard area, and monitor stand", "done": false},
+        {"id": "s_dk_4", "text": "Return only daily essentials with breathing room", "done": false}
+      ]
+    },
+    {
+      "id": "dz_bed",
+      "tag": "2 · Soft Reset",
+      "title": "Bed & Laundry Pile",
+      "steps": [
+        {"id": "s_bd_1", "text": "Clear any clutter or bags off the bed", "done": false},
+        {"id": "s_bd_2", "text": "Gather all dirty clothes into the laundry basket", "done": false},
+        {"id": "s_bd_3", "text": "Straighten sheets, fluff pillows, and fold blanket", "done": false}
+      ]
+    },
+    {
+      "id": "dz_floor",
+      "tag": "3 · Clear Floor",
+      "title": "Sweep & Mop Floor",
+      "steps": [
+        {"id": "s_fl_1", "text": "Pick up anything left on the floor and toss trash in the open bag", "done": false},
+        {"id": "s_fl_2", "text": "Sweep corners and baseboards toward the center", "done": false},
+        {"id": "s_fl_3", "text": "Wipe or mop from the back corner toward the doorway", "done": false},
+        {"id": "s_fl_4", "text": "Take a 3-minute water break while the floor dries", "done": false}
+      ]
+    },
+    {
+      "id": "dz_shelves",
+      "tag": "4 · Shelves",
+      "title": "Shelves & Top Drawers",
+      "steps": [
+        {"id": "s_sh_1", "text": "Clear one shelf completely without overthinking", "done": false},
+        {"id": "s_sh_2", "text": "Toss broken clutter and move loose cables to CABLES & TECH", "done": false},
+        {"id": "s_sh_3", "text": "Dust the shelf and return only items that earn their spot", "done": false}
+      ]
+    },
+    {
+      "id": "dz_close",
+      "tag": "5 · Bonus",
+      "title": "Boxes & Closing Ritual",
+      "steps": [
+        {"id": "s_cl_1", "text": "Label 1 storage box and stack it neatly out of the walkway", "done": false},
+        {"id": "s_cl_2", "text": "Take the filled trash bag completely out of the room", "done": false},
+        {"id": "s_cl_3", "text": "Drink water and look around your reclaimed space", "done": false}
+      ]
+    }
+  ],
+  "room_reset_boxes": [
+    {"id": "db_docs", "label": "DOCUMENTS", "hint": "Bills, receipts, medical records, important papers", "items": []},
+    {"id": "db_cables", "label": "CABLES & TECH", "hint": "Chargers, adapters, spare peripherals, drives", "items": []},
+    {"id": "db_books", "label": "BOOKS & NOTES", "hint": "Notebooks, reference books, sketchpads", "items": []},
+    {"id": "db_donate", "label": "DONATE / REMOVE", "hint": "Good items that have finished their cycle here", "items": []}
+  ],
+  "daily_quotes": [
+    {"quote": "Muddy water is best cleared by leaving it alone.", "author": "Alan Watts"},
+    {"quote": "Nature loves courage. You make the commitment and nature will respond to that commitment by removing impossible obstacles.", "author": "Terence McKenna"},
+    {"quote": "We're all just walking each other home.", "author": "Ram Dass"},
+    {"quote": "The attempt to escape from pain is what creates more pain.", "author": "Gabor Maté"},
+    {"quote": "You do not rise to the level of your goals. You fall to the level of your systems.", "author": "James Clear"},
+    {"quote": "The impediment to action advances action. What stands in the way becomes the way.", "author": "Marcus Aurelius"},
+    {"quote": "The meaning of life is just to be alive. It is so plain and so obvious and so simple.", "author": "Alan Watts"},
+    {"quote": "Start small, verify reality, and let momentum carry the rest.", "author": "Zero-Credit Principle"}
+  ]
+}
