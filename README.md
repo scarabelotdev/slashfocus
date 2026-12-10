@@ -1,4 +1,4 @@
-<p align="right">
+﻿<p align="right">
   <img src="./assets/flags/us.svg" width="16" align="absmiddle" alt="EN" /> <strong>EN</strong>
   &nbsp;·&nbsp;
   <a href="./README.pt-BR.md"><img src="./assets/flags/br.svg" width="16" align="absmiddle" alt="PT-BR" /> PT-BR</a>
@@ -14,9 +14,6 @@
 
 ![SlashFocus Dashboard](assets/preview.png)
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
-[![Python 3.10+](https://img.shields.io/badge/Python-3.10%2B-3776AB.svg)](https://www.python.org/)
-[![Zero Electron](https://img.shields.io/badge/Footprint-~20%20MB%20RAM-emerald.svg)](#architecture)
 
 Traditional focus blockers fail ADHD/AuDHD developers because you can disable them in one impulsive click—or negotiate yourself into "rewarding intention instead of execution." **`slashfocus`** enforces a **Zero-Credit Rule**: games and high-dopamine distractions stay locked every day until you log **3 concrete physical/craft proofs** (`body`, `space`, `craft`), with an anti-impulse cooldown on rule edits and an automatic sleep-lock window.
 
