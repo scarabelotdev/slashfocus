@@ -31,7 +31,7 @@ DEFAULT_QUOTES = [
     {"text": "Action comes first; motivation shows up ten minutes later.", "author": "Zero-Credit Rule"},
     {"text": "Make the floor clear before you try to clear your head.", "author": "SlashFocus"},
     {"text": "You do not need a perfect day. You need three real proofs.", "author": "SlashFocus"},
-    {"text": "Friction on distraction beats willpower every single time.", "author": "Ring-0 Principle"},
+    {"text": "Friction on distraction beats willpower every single time.", "author": "SlashFocus"},
 ]
 
 
